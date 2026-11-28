@@ -421,6 +421,7 @@ h2 {
 }
 
 .haircut-example {
-  max-width: 22rem;
-  margin: 1.25rem 0 0;
+  grid-column: 1 / -1;
+  max-width: 16rem;
+  margin: .65rem 0 0;
 }
