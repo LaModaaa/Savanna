@@ -419,3 +419,8 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   .button { transition: none; }
 }
+
+.haircut-example {
+  max-width: 22rem;
+  margin: 1.25rem 0 0;
+}
